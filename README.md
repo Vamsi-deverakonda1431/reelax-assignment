@@ -1,16 +1,19 @@
-# React + Vite
+Hello Team,
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Please find below my submission for the Reelax React JS assignment.
 
-Currently, two official plugins are available:
+GitHub Repository:
+https://github.com/Vamsi-deverakonda1431/reelax-assignment
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Live Deployment:
+https://reelax-assignment-one.vercel.app/
 
-## React Compiler
+Tech Stack Used:
+- React JS
+- Vite
+- CSS3
+- React Icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application is built using a component-based architecture and is fully responsive.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Thank you.
